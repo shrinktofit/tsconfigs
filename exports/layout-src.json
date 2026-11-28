@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "include": ["${configDir}/src"],
+  "compilerOptions": {
+    "outDir": "${configDir}/lib",
+    "rootDir": "${configDir}/src",
+  }
+}
