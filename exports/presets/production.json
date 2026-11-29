@@ -4,4 +4,7 @@
     "../fundamental.json",
     "../layout-src.json",
   ],
+  "compilerOptions": {
+    "rewriteRelativeImportExtensions": true,
+  },
 }
