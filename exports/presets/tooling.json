@@ -5,6 +5,9 @@
     "../layout-flat.json",
   ],
   "compilerOptions": {
+    "composite": false,
+    "declaration": false,
+    "declarationMap": false,
     "noEmit": true,
     "erasableSyntaxOnly": true,
     "lib": ["ESNext"],
