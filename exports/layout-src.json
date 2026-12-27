@@ -1,6 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "include": ["${configDir}/src"],
+  "include": [
+    "${configDir}/src",
+    "${configDir}/types"
+  ],
   "compilerOptions": {
     "outDir": "${configDir}/lib",
     "rootDir": "${configDir}/src",

@@ -1,6 +1,6 @@
 {
   "name": "@shrinktofit/tsconfigs",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Shared TypeScript configuration presets for production, tests, and tooling.",
   "type": "module",
   "files": [
